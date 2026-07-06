@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="OfferOS Studio is a premium custom offer builder for agencies and service businesses."
+    />
+    <title>OfferOS Studio</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar" aria-label="OfferOS workspace header">
+        <a class="brand" href="#studio" aria-label="OfferOS Studio home">
+          <span class="brand-mark" aria-hidden="true">O</span>
+          <span>
+            <strong>OfferOS</strong>
+            <small>Custom revenue offers</small>
+          </span>
+        </a>
+
+        <nav class="topnav" aria-label="Workspace sections">
+          <a href="#studio">Studio</a>
+          <a href="#economics">Economics</a>
+          <a href="#assets">Assets</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="ghost-button" type="button" id="resetButton">Reset</button>
+          <button class="primary-button" type="button" id="sendButton">Send offer</button>
+        </div>
+      </header>
+
+      <main id="studio">
+        <section class="intro-grid" aria-labelledby="pageTitle">
+          <div class="intro-copy">
+            <p class="eyebrow">Sellable in a weekend</p>
+            <h1 id="pageTitle">Turn any service business into a premium paid offer.</h1>
+            <p>
+              Build the package, prove the upside, and send a client-ready proposal without
+              looking like another template shop.
+            </p>
+          </div>
+
+          <div class="market-strip" aria-label="Product proof">
+            <div>
+              <strong id="packagePriceLabel">GBP 1,500</strong>
+              <span>setup fee</span>
+            </div>
+            <div>
+              <strong id="retainerLabel">GBP 349</strong>
+              <span>monthly</span>
+            </div>
+            <div>
+              <strong id="roiLabel">7.6x</strong>
+              <span>projected ROI</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="Offer builder workspace">
+          <aside class="panel builder-panel" aria-labelledby="builderTitle">
+            <div class="panel-heading">
+              <p class="section-kicker">Configure</p>
+              <h2 id="builderTitle">Business profile</h2>
+            </div>
+
+            <label class="field">
+              <span>Client name</span>
+              <input id="clientName" value="Rochdale Dental Studio" autocomplete="organization" />
+            </label>
+
+            <label class="field">
+              <span>Local market</span>
+              <input id="marketName" value="Greater Manchester" autocomplete="address-level2" />
+            </label>
+
+            <div class="field-group">
+              <span class="field-label">Industry</span>
+              <div class="segmented" role="radiogroup" aria-label="Choose industry">
+                <button class="segment is-active" type="button" data-industry="clinic" aria-pressed="true">
+                  Clinic
+                </button>
+                <button class="segment" type="button" data-industry="home" aria-pressed="false">
+                  Home
+                </button>
+                <button class="segment" type="button" data-industry="fitness" aria-pressed="false">
+                  Fitness
+                </button>
+                <button class="segment" type="button" data-industry="beauty" aria-pressed="false">
+                  Beauty
+                </button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">Offer mode</span>
+              <div class="toggle-row">
+                <label>
+                  <input type="checkbox" id="doneForYou" checked />
+                  <span>Done-for-you launch</span>
+                </label>
+                <label>
+                  <input type="checkbox" id="guarantee" checked />
+                  <span>Lead guarantee</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="slider-stack">
+              <label class="range-field">
+                <span>
+                  Leads per month
+                  <strong id="leadsValue">38</strong>
+                </span>
+                <input id="leads" type="range" min="10" max="120" value="38" />
+              </label>
+
+              <label class="range-field">
+                <span>
+                  Close rate
+                  <strong id="closeRateValue">24%</strong>
+                </span>
+                <input id="closeRate" type="range" min="8" max="55" value="24" />
+              </label>
+
+              <label class="range-field">
+                <span>
+                  Average job value
+                  <strong id="jobValueLabel">GBP 850</strong>
+                </span>
+                <input id="jobValue" type="range" min="150" max="4500" step="50" value="850" />
+              </label>
+            </div>
+          </aside>
+
+          <section class="panel preview-panel" aria-labelledby="previewTitle">
+            <div class="preview-top">
+              <div>
+                <p class="section-kicker">Live preview</p>
+                <h2 id="previewTitle">Client-ready offer page</h2>
+              </div>
+              <span class="status-pill" id="readinessPill">Ready to sell</span>
+            </div>
+
+            <article class="offer-preview" aria-live="polite">
+              <div class="offer-hero">
+                <p id="previewMarket">Greater Manchester growth system</p>
+                <h3 id="previewHeadline">Book more high-value consultations in 30 days.</h3>
+                <span id="previewClient">Built for Rochdale Dental Studio</span>
+              </div>
+
+              <div class="offer-proof">
+                <div>
+                  <strong id="newCustomersLabel">9</strong>
+                  <span>new customers</span>
+                </div>
+                <div>
+                  <strong id="monthlyRevenueLabel">GBP 7,650</strong>
+                  <span>monthly revenue upside</span>
+                </div>
+                <div>
+                  <strong id="paybackLabel">6 days</strong>
+                  <span>payback window</span>
+                </div>
+              </div>
+
+              <div class="offer-body">
+                <div>
+                  <h4 id="packageName">Premium Consultation Engine</h4>
+                  <p id="packageCopy">
+                    A done-for-you offer page, ad angle, follow-up flow, and lead routing system
+                    designed to turn local search intent into booked consultations.
+                  </p>
+                </div>
+                <ul class="deliverables" id="deliverablesList"></ul>
+              </div>
+
+              <div class="proposal-footer">
+                <div>
+                  <span>Client investment</span>
+                  <strong id="investmentLabel">GBP 1,500 setup + GBP 349/mo</strong>
+                </div>
+                <button class="primary-button compact" type="button" data-copy="proposal">
+                  Copy proposal
+                </button>
+              </div>
+            </article>
+          </section>
+
+          <aside class="panel economics-panel" id="economics" aria-labelledby="economicsTitle">
+            <div class="panel-heading">
+              <p class="section-kicker">Deal math</p>
+              <h2 id="economicsTitle">Price and upside</h2>
+            </div>
+
+            <div class="metric-focus">
+              <span>Projected monthly upside</span>
+              <strong id="upsideLabel">GBP 7,650</strong>
+              <p id="confidenceLine">Based on 38 leads at 24% close rate.</p>
+            </div>
+
+            <div class="slider-stack">
+              <label class="range-field">
+                <span>
+                  Setup fee
+                  <strong id="setupFeeLabel">GBP 1,500</strong>
+                </span>
+                <input id="setupFee" type="range" min="500" max="8000" step="100" value="1500" />
+              </label>
+
+              <label class="range-field">
+                <span>
+                  Monthly retainer
+                  <strong id="retainerRangeLabel">GBP 349</strong>
+                </span>
+                <input id="retainer" type="range" min="99" max="2500" step="50" value="349" />
+              </label>
+            </div>
+
+            <div class="deal-table" aria-label="Economics breakdown">
+              <div>
+                <span>Annual client upside</span>
+                <strong id="annualUpsideLabel">GBP 91,800</strong>
+              </div>
+              <div>
+                <span>First-year client cost</span>
+                <strong id="firstYearCostLabel">GBP 5,688</strong>
+              </div>
+              <div>
+                <span>Value gap</span>
+                <strong id="valueGapLabel">GBP 86,112</strong>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="assets-section" id="assets" aria-labelledby="assetsTitle">
+          <div class="section-headline">
+            <p class="section-kicker">Sales assets</p>
+            <h2 id="assetsTitle">Everything needed to pitch this today.</h2>
+          </div>
+
+          <div class="asset-grid">
+            <article class="asset-block">
+              <div>
+                <span>Opening message</span>
+                <p id="messageAsset">
+                  I built you a clear path to 9 new high-value consultations a month without
+                  changing your core offer.
+                </p>
+              </div>
+              <button class="ghost-button compact" type="button" data-copy="message">Copy</button>
+            </article>
+
+            <article class="asset-block">
+              <div>
+                <span>Ad hook</span>
+                <p id="hookAsset">
+                  Greater Manchester patients are already searching. Make your best treatment
+                  journey the obvious next step.
+                </p>
+              </div>
+              <button class="ghost-button compact" type="button" data-copy="hook">Copy</button>
+            </article>
+
+            <article class="asset-block">
+              <div>
+                <span>Guarantee</span>
+                <p id="guaranteeAsset">
+                  Launch with a 30-day lead sprint and keep optimizing until the first qualified
+                  enquiries arrive.
+                </p>
+              </div>
+              <button class="ghost-button compact" type="button" data-copy="guarantee">Copy</button>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+    <script src="./app.js"></script>
+  </body>
+</html>
